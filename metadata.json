@@ -1,0 +1,5 @@
+{
+  "name": "CardShift",
+  "description": "A frontend-only React app for browsing One Piece cards and generating AI-swapped character layers using Gemini and Nano Banana concepts.",
+  "requestFramePermissions": []
+}

@@ -1,0 +1,62 @@
+[
+  {
+    "id": "OP01-001",
+    "name": "Roronoa Zoro",
+    "type": "LEADER",
+    "rarity": "L",
+    "colors": ["Red"],
+    "setId": "OP01",
+    "setName": "Romance Dawn",
+    "imageUrl": "https://en.onepiece-cardgame.com/images/cardlist/card/OP01-001.png"
+  },
+  {
+    "id": "OP01-002",
+    "name": "Law",
+    "type": "CHARACTER",
+    "rarity": "L",
+    "colors": ["Red", "Green"],
+    "setId": "OP01",
+    "setName": "Romance Dawn",
+    "imageUrl": "https://en.onepiece-cardgame.com/images/cardlist/card/OP01-002.png"
+  },
+  {
+    "id": "OP01-003",
+    "name": "Luffy",
+    "type": "CHARACTER",
+    "rarity": "SR",
+    "colors": ["Red"],
+    "setId": "OP01",
+    "setName": "Romance Dawn",
+    "imageUrl": "https://en.onepiece-cardgame.com/images/cardlist/card/OP01-003.png"
+  },
+  {
+    "id": "OP01-004",
+    "name": "Sanji",
+    "type": "CHARACTER",
+    "rarity": "R",
+    "colors": ["Red"],
+    "setId": "OP01",
+    "setName": "Romance Dawn",
+    "imageUrl": "https://en.onepiece-cardgame.com/images/cardlist/card/OP01-004.png"
+  },
+  {
+    "id": "ST01-001",
+    "name": "Monkey D. Luffy",
+    "type": "LEADER",
+    "rarity": "L",
+    "colors": ["Red"],
+    "setId": "ST01",
+    "setName": "Straw Hat Crew",
+    "imageUrl": "https://en.onepiece-cardgame.com/images/cardlist/card/ST01-001.png"
+  },
+  {
+    "id": "ST01-002",
+    "name": "Usopp",
+    "type": "CHARACTER",
+    "rarity": "C",
+    "colors": ["Red"],
+    "setId": "ST01",
+    "setName": "Straw Hat Crew",
+    "imageUrl": "https://en.onepiece-cardgame.com/images/cardlist/card/ST01-002.png"
+  }
+]

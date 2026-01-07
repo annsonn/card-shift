@@ -1,0 +1,11 @@
+[
+  { "id": "OP01", "name": "Romance Dawn", "type": "BOOSTER" },
+  { "id": "OP02", "name": "Paramount War", "type": "BOOSTER" },
+  { "id": "OP03", "name": "Pillars of Strength", "type": "BOOSTER" },
+  { "id": "OP04", "name": "Kingdoms of Intrigue", "type": "BOOSTER" },
+  { "id": "OP05", "name": "Awakening of the New Era", "type": "BOOSTER" },
+  { "id": "ST01", "name": "Straw Hat Crew", "type": "STARTER" },
+  { "id": "ST02", "name": "Worst Generation", "type": "STARTER" },
+  { "id": "ST03", "name": "The Seven Warlords of the Sea", "type": "STARTER" },
+  { "id": "ST04", "name": "Animal Kingdom Pirates", "type": "STARTER" }
+]
